@@ -1,0 +1,259 @@
+{
+  "dataset": {
+    "name": "sklearn.datasets.load_digits",
+    "samples": 1797,
+    "feature_shape": [
+      8,
+      8
+    ],
+    "features": 64,
+    "classes": 10,
+    "pixel_value_range": [
+      0,
+      16
+    ]
+  },
+  "split": {
+    "train_samples": 1437,
+    "test_samples": 360,
+    "test_size": 0.2,
+    "stratified": true,
+    "random_state": 42
+  },
+  "cross_validation": {
+    "folds": 5,
+    "stratified": true,
+    "shuffle": true,
+    "random_state": 42,
+    "results": [
+      {
+        "model": "KNN (k=3)",
+        "cv_accuracy_mean": 0.976333236546651,
+        "cv_accuracy_std": 0.00745616545210838,
+        "cv_runtime_seconds": 0.06780540000181645
+      },
+      {
+        "model": "Logistic Regression",
+        "cv_accuracy_mean": 0.9679950638792102,
+        "cv_accuracy_std": 0.007404622404926589,
+        "cv_runtime_seconds": 0.09895220000180416
+      },
+      {
+        "model": "Dummy (most frequent)",
+        "cv_accuracy_mean": 0.10090495547812621,
+        "cv_accuracy_std": 0.00017188153924872253,
+        "cv_runtime_seconds": 0.008778899995377287
+      }
+    ]
+  },
+  "selected_model": "KNN (k=3)",
+  "held_out_metrics": {
+    "accuracy": 0.9666666666666667,
+    "macro_precision": 0.9677586019362335,
+    "macro_recall": 0.9664242814242814,
+    "macro_f1": 0.9663040093538994
+  },
+  "confusion_matrix": [
+    [
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      35,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      34,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      33
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "1": {
+      "precision": 0.9210526315789473,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.9459459459459459,
+      "support": 36.0
+    },
+    "2": {
+      "precision": 0.8974358974358975,
+      "recall": 1.0,
+      "f1-score": 0.9459459459459459,
+      "support": 35.0
+    },
+    "3": {
+      "precision": 1.0,
+      "recall": 0.972972972972973,
+      "f1-score": 0.9863013698630136,
+      "support": 37.0
+    },
+    "4": {
+      "precision": 0.9714285714285714,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9577464788732394,
+      "support": 36.0
+    },
+    "5": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 37.0
+    },
+    "6": {
+      "precision": 0.972972972972973,
+      "recall": 1.0,
+      "f1-score": 0.9863013698630136,
+      "support": 36.0
+    },
+    "7": {
+      "precision": 0.9459459459459459,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.958904109589041,
+      "support": 36.0
+    },
+    "8": {
+      "precision": 0.96875,
+      "recall": 0.8857142857142857,
+      "f1-score": 0.9253731343283582,
+      "support": 35.0
+    },
+    "9": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9565217391304348,
+      "support": 36.0
+    },
+    "accuracy": 0.9666666666666667,
+    "macro avg": {
+      "precision": 0.9677586019362335,
+      "recall": 0.9664242814242814,
+      "f1-score": 0.9663040093538994,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.9681303077766894,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9666234046027569,
+      "support": 360.0
+    }
+  },
+  "misclassification_count": 12,
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "scikit_learn": "1.9.1"
+  }
+}
